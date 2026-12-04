@@ -593,10 +593,10 @@
     "url": "https://mlflow.cloud.ai4eosc.eu",
     "icon": "https://raw.githubusercontent.com/ai4eosc/status/master/static/logo.png",
     "slug": "m-lflow-ui-ai-4-eosc-prod",
-    "status": "up",
+    "status": "down",
     "uptime": "99.27%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 968,
@@ -606,7 +606,8 @@
     "timeYear": 939,
     "dailyMinutesDown": {
       "2026-05-26": 112,
-      "2026-09-15": 183
+      "2026-09-15": 183,
+      "2026-12-04": 1
     }
   },
   {
@@ -706,11 +707,11 @@
     "icon": "https://community.cloud.ai4eosc.eu/uploads/default/original/1X/650b958dafabd75d48a8ca187bf969e80bf24bc4.svg",
     "slug": "ai-community-eosc-prod",
     "status": "up",
-    "uptime": "33.82%",
+    "uptime": "33.85%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "33.82%",
+    "uptimeYear": "33.85%",
     "time": 770,
     "timeDay": 416,
     "timeWeek": 962,
