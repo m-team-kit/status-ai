@@ -5,7 +5,7 @@
     "icon": "https://raw.githubusercontent.com/m-team-kit/templates-hub/main/pictures/cookiecutter_simple_small.png",
     "slug": "software-template-generator-ui-templates-hub",
     "status": "up",
-    "uptime": "84.26%",
+    "uptime": "84.27%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -197,7 +197,7 @@
     "time": 162,
     "timeDay": 243,
     "timeWeek": 207,
-    "timeMonth": 222,
+    "timeMonth": 223,
     "timeYear": 174,
     "dailyMinutesDown": {
       "2026-10-17": 999,
@@ -381,7 +381,7 @@
     "time": 670,
     "timeDay": 548,
     "timeWeek": 610,
-    "timeMonth": 656,
+    "timeMonth": 653,
     "timeYear": 670,
     "dailyMinutesDown": {}
   },
@@ -417,7 +417,7 @@
     "time": 916,
     "timeDay": 211,
     "timeWeek": 263,
-    "timeMonth": 248,
+    "timeMonth": 252,
     "timeYear": 798,
     "dailyMinutesDown": {
       "2026-03-04": 14,
@@ -593,21 +593,22 @@
     "url": "https://mlflow.cloud.ai4eosc.eu",
     "icon": "https://raw.githubusercontent.com/ai4eosc/status/master/static/logo.png",
     "slug": "m-lflow-ui-ai-4-eosc-prod",
-    "status": "up",
+    "status": "down",
     "uptime": "99.25%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.03%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.02%",
     "uptimeYear": "99.86%",
     "time": 956,
     "timeDay": 723,
     "timeWeek": 841,
-    "timeMonth": 821,
+    "timeMonth": 823,
     "timeYear": 915,
     "dailyMinutesDown": {
       "2026-05-26": 112,
       "2026-09-15": 183,
-      "2026-12-04": 424
+      "2026-12-04": 424,
+      "2026-12-24": 5
     }
   },
   {
@@ -615,19 +616,20 @@
     "url": "https://mlflow.cloud.imagine-ai.eu",
     "icon": "https://cdn.imagine-ai.eu/app/uploads/2023/02/logo-imagine-full-blue.png",
     "slug": "m-lflow-ui-i-magine-prod",
-    "status": "up",
+    "status": "down",
     "uptime": "99.58%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 1082,
     "timeDay": 618,
     "timeWeek": 1065,
-    "timeMonth": 1034,
+    "timeMonth": 1020,
     "timeYear": 1044,
     "dailyMinutesDown": {
-      "2026-09-15": 178
+      "2026-09-15": 178,
+      "2026-12-24": 0
     }
   },
   {
@@ -644,7 +646,7 @@
     "time": 1369,
     "timeDay": 1691,
     "timeWeek": 2159,
-    "timeMonth": 2295,
+    "timeMonth": 2292,
     "timeYear": 1566,
     "dailyMinutesDown": {
       "2026-05-27": 128
@@ -664,7 +666,7 @@
     "time": 202,
     "timeDay": 404,
     "timeWeek": 173,
-    "timeMonth": 211,
+    "timeMonth": 212,
     "timeYear": 202,
     "dailyMinutesDown": {
       "2026-12-05": 470
@@ -684,7 +686,7 @@
     "time": 1087,
     "timeDay": 1373,
     "timeWeek": 1294,
-    "timeMonth": 1287,
+    "timeMonth": 1284,
     "timeYear": 1087,
     "dailyMinutesDown": {
       "2026-03-24": 401,
@@ -708,15 +710,15 @@
     "icon": "https://community.cloud.ai4eosc.eu/uploads/default/original/1X/650b958dafabd75d48a8ca187bf969e80bf24bc4.svg",
     "slug": "ai-community-eosc-prod",
     "status": "up",
-    "uptime": "38.66%",
+    "uptime": "38.77%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "38.66%",
+    "uptimeYear": "38.77%",
     "time": 711,
     "timeDay": 385,
     "timeWeek": 481,
-    "timeMonth": 554,
+    "timeMonth": 559,
     "timeYear": 711,
     "dailyMinutesDown": {
       "2026-10-17": 999,
